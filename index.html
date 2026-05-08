@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jemlabs - Building with AI</title>
+  <meta name="description" content="Jemlabs is a founder archive and AI-native systems lab for essays, projects, build logs, reading notes, and GitHub updates.">
+  <meta property="og:title" content="Jemlabs - Building with AI">
+  <meta property="og:description" content="Essays, projects, build logs, and notes from the AI industrial revolution.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f1e7">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#home" data-route="home" aria-label="Jemlabs home">
+        <span class="brand-mark">J</span>
+        <span>Jemlabs</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="#essays" data-route="essays">Essays</a>
+        <a href="#projects" data-route="projects">Projects</a>
+        <a href="#building" data-route="building">Building</a>
+        <a href="#bookshelf" data-route="bookshelf">Bookshelf</a>
+        <a href="#github" data-route="github">GitHub</a>
+        <a href="#about" data-route="about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="page active" data-page="home" aria-labelledby="home-title">
+      <div class="home-grid container">
+        <div class="home-copy">
+          <p class="eyebrow">AI-native systems lab</p>
+          <h1 id="home-title">Building the operating layer for an AI-native business.</h1>
+          <p class="lead">Jemlabs is a working archive for essays, projects, build logs, reading notes, and operating ideas at the edge of AI, sales, distribution, and workflow design.</p>
+          <div class="home-actions">
+            <a class="button primary" href="#building" data-route="building">Read build logs</a>
+            <a class="button secondary" href="#projects" data-route="projects">See projects</a>
+          </div>
+        </div>
+        <figure class="systems-figure">
+          <img src="/assets/systems-map.svg" alt="A visual map connecting customers, systems, AI operations, sales, build logs, and archive memory.">
+        </figure>
+      </div>
+      <div class="container signal-strip" aria-label="Site highlights">
+        <a href="#essays" data-route="essays">
+          <span>Latest essay</span>
+          The AI Operating System Thesis
+        </a>
+        <a href="#projects" data-route="projects">
+          <span>Active project</span>
+          AI Sales Ops Studio
+        </a>
+        <a href="#github" data-route="github">
+          <span>Deployment</span>
+          Vercel-ready static site
+        </a>
+      </div>
+    </section>
+
+    <section id="essays" class="page" data-page="essays" aria-labelledby="essays-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">Writing</p>
+          <h2 id="essays-title" class="page-title">Essays</h2>
+          <p class="page-desc">Long-form notes on AI, systems, sales, distribution, and building with AI.</p>
+        </header>
+        <div class="filter-bar" aria-label="Essay filters">
+          <button class="filter-btn active" type="button" data-filter="all" data-group="essays">All</button>
+          <button class="filter-btn" type="button" data-filter="AI" data-group="essays">AI</button>
+          <button class="filter-btn" type="button" data-filter="Systems" data-group="essays">Systems</button>
+          <button class="filter-btn" type="button" data-filter="Sales" data-group="essays">Sales</button>
+          <button class="filter-btn" type="button" data-filter="Distribution" data-group="essays">Distribution</button>
+        </div>
+        <div class="year-group">
+          <p class="year-label">2026</p>
+          <article class="list-row featured" data-group-item="essays" data-category="Systems">
+            <time datetime="2026-05-07">May 07</time>
+            <div>
+              <h3>The AI Operating System Thesis</h3>
+              <p>Every business is about to run on an AI operating system. Here is what that means for founders and operators building now.</p>
+            </div>
+            <span class="meta-chip">Systems / 9 min</span>
+          </article>
+          <article class="list-row" data-group-item="essays" data-category="AI">
+            <time datetime="2026-05-04">May 04</time>
+            <div>
+              <h3>AI as the New Electricity</h3>
+              <p>The infrastructure analogy is not just a metaphor. AI capability will reshape every industry the way electricity did.</p>
+            </div>
+            <span class="meta-chip">AI / 7 min</span>
+          </article>
+          <article class="list-row" data-group-item="essays" data-category="Distribution">
+            <time datetime="2026-04-29">Apr 29</time>
+            <div>
+              <h3>Distribution Is the Moat</h3>
+              <p>The question is no longer who has the best model. It is who has built the deepest path to the customer.</p>
+            </div>
+            <span class="meta-chip">Distribution / 6 min</span>
+          </article>
+          <article class="list-row" data-group-item="essays" data-category="Systems">
+            <time datetime="2026-04-21">Apr 21</time>
+            <div>
+              <h3>The Automation Ladder</h3>
+              <p>A framework for deciding which tasks to automate first, and why the order matters more than the tools.</p>
+            </div>
+            <span class="meta-chip">Systems / 8 min</span>
+          </article>
+          <article class="list-row" data-group-item="essays" data-category="Sales">
+            <time datetime="2026-03-15">Mar 15</time>
+            <div>
+              <h3>Why Outbound Still Works</h3>
+              <p>Every year someone declares cold outbound dead. Every year operators running tight sequences prove them wrong.</p>
+            </div>
+            <span class="meta-chip">Sales / 5 min</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="page" data-page="projects" aria-labelledby="projects-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">Workbench</p>
+          <h2 id="projects-title" class="page-title">Projects</h2>
+          <p class="page-desc">Live experiments, systems, and client-facing tools in progress.</p>
+        </header>
+        <div class="project-section">
+          <p class="section-label">Active</p>
+          <article class="project-row">
+            <div>
+              <h3>AI Sales Ops Studio</h3>
+              <p>A set of repeatable workflows for prospect research, outbound sequencing, CRM hygiene, and sales handoff automation.</p>
+              <span class="project-meta">Systems / Updated May 2026</span>
+            </div>
+            <span class="status active">Active</span>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Founder Archive</h3>
+              <p>The public memory layer for Jemlabs: essays, build logs, reading notes, and operating principles in one durable home.</p>
+              <span class="project-meta">Publishing / Updated May 2026</span>
+            </div>
+            <span class="status active">Active</span>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Automation Audit Kit</h3>
+              <p>A lightweight diagnostic for finding high-value automation candidates inside manual business workflows.</p>
+              <span class="project-meta">Client work / Testing</span>
+            </div>
+            <span class="status testing">Testing</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="building" class="page" data-page="building" aria-labelledby="building-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">Build logs</p>
+          <h2 id="building-title" class="page-title">Building in public</h2>
+          <p class="page-desc">Short, honest notes from the workbench: what changed, what broke, what got clearer.</p>
+        </header>
+        <div class="log-list">
+          <article class="log-entry">
+            <time datetime="2026-05-08">May 08, 2026</time>
+            <h3>Turning the OpenDesign draft into a real site</h3>
+            <dl>
+              <div><dt>Changed</dt><dd>Rebuilt the draft as a static Vercel project with proper routes, metadata, mobile navigation, and a source/deployment page.</dd></div>
+              <div><dt>Learned</dt><dd>The original preview had the right editorial tone, but it needed a home page and durable navigation before publishing.</dd></div>
+              <div><dt>Next</dt><dd>Connect the production deployment to GitHub and replace placeholder social links once the profiles are ready.</dd></div>
+            </dl>
+            <span class="log-tag">Founder Archive</span>
+          </article>
+          <article class="log-entry">
+            <time datetime="2026-05-06">May 06, 2026</time>
+            <h3>Choosing the first operating-system wedge</h3>
+            <dl>
+              <div><dt>Changed</dt><dd>Narrowed the first Jemlabs offer toward sales operations instead of generic AI automation.</dd></div>
+              <div><dt>Learned</dt><dd>Specific workflow pain beats general capability. Buyers care about cycle time, handoffs, and clean follow-up.</dd></div>
+              <div><dt>Next</dt><dd>Turn the audit questions into a repeatable client intake process.</dd></div>
+            </dl>
+            <span class="log-tag">AI Sales Ops Studio</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bookshelf" class="page" data-page="bookshelf" aria-labelledby="bookshelf-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">Reading</p>
+          <h2 id="bookshelf-title" class="page-title">Bookshelf</h2>
+          <p class="page-desc">Books and notes that shape how Jemlabs thinks about AI, systems, sales, and business design.</p>
+        </header>
+        <div class="tabs" role="tablist" aria-label="Bookshelf tabs">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="read">Read</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="to-read">To read</button>
+        </div>
+        <div class="tab-panel active" data-panel="read">
+          <article class="book-row">
+            <div><h3>Zero to One</h3><p>Peter Thiel with Blake Masters</p><p>The cleanest articulation of building something genuinely new instead of competing inside an existing market.</p></div>
+            <span class="rating essential">Essential</span>
+          </article>
+          <article class="book-row">
+            <div><h3>The Mom Test</h3><p>Rob Fitzpatrick</p><p>The best short book on asking customer questions that do not let people politely lie to you.</p></div>
+            <span class="rating essential">Essential</span>
+          </article>
+          <article class="book-row">
+            <div><h3>Technological Revolutions and Financial Capital</h3><p>Carlota Perez</p><p>The strongest framework for understanding installation and deployment phases in a technological shift.</p></div>
+            <span class="rating essential">Essential</span>
+          </article>
+        </div>
+        <div class="tab-panel" data-panel="to-read" hidden>
+          <article class="book-row">
+            <div><h3>Poor Charlie's Almanack</h3><p>Charlie Munger</p><p>Mental models, inversion, and multidisciplinary thinking. Long overdue.</p></div>
+            <span class="rating priority">High</span>
+          </article>
+          <article class="book-row">
+            <div><h3>High Output Management</h3><p>Andy Grove</p><p>The canonical text on management leverage and operating systems for teams.</p></div>
+            <span class="rating priority">High</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="github" class="page" data-page="github" aria-labelledby="github-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">Source and deploy</p>
+          <h2 id="github-title" class="page-title">GitHub page</h2>
+          <p class="page-desc">A simple public record for how this site is versioned, reviewed, and shipped to Vercel.</p>
+        </header>
+        <div class="github-grid">
+          <article class="github-card">
+            <p class="card-label">Current change</p>
+            <h3>OpenDesign draft to production site</h3>
+            <p>The protected preview was rebuilt as a static project with a home page, section routing, responsive navigation, SEO metadata, and Vercel configuration.</p>
+          </article>
+          <article class="github-card">
+            <p class="card-label">Repository status</p>
+            <h3 id="repo-status">Connected to GitHub</h3>
+            <p id="repo-status-copy">The production source lives in <a href="https://github.com/josephmcgregorx/jemlabs-archive" target="_blank" rel="noreferrer">josephmcgregorx/jemlabs-archive</a>, separate from the Jemlabs business-site repository.</p>
+          </article>
+          <article class="github-card">
+            <p class="card-label">Deploy flow</p>
+            <h3>GitHub to Vercel</h3>
+            <p>Production should publish from the GitHub repository, with Vercel building the static site from the project root and serving <code>index.html</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="page" data-page="about" aria-labelledby="about-title">
+      <div class="container main-pad">
+        <header class="page-header">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title" class="page-title">Jemlabs</h2>
+          <p class="page-desc">Building with AI.</p>
+        </header>
+        <div class="about-body">
+          <p class="about-statement">Jemlabs is a founder archive and AI-native systems lab focused on business automation, workflows, distribution, and the changing nature of work.</p>
+          <section class="about-section">
+            <h3>What this is</h3>
+            <p>This site is where I publish essays, build logs, projects, and reading notes about building with AI. It is a working archive, not a static portfolio.</p>
+          </section>
+          <section class="about-section">
+            <h3>Current focus</h3>
+            <ul>
+              <li>AI-native business systems and automation</li>
+              <li>Sales and distribution for early-stage companies</li>
+              <li>Business operating systems</li>
+              <li>Writing and publishing in public</li>
+            </ul>
+          </section>
+          <section class="about-section">
+            <h3>Contact</h3>
+            <p>I am available for consulting work on AI systems, business automation, and sales operations.</p>
+            <div class="contact-line">
+              <a href="mailto:josephjmcgregor@gmail.com">Email</a>
+              <a href="#github" data-route="github">GitHub</a>
+              <a href="#projects" data-route="projects">Projects</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Jemlabs</p>
+      <nav aria-label="Footer navigation">
+        <a href="#essays" data-route="essays">Essays</a>
+        <a href="#projects" data-route="projects">Projects</a>
+        <a href="#building" data-route="building">Building</a>
+        <a href="#github" data-route="github">GitHub</a>
+        <a href="#about" data-route="about">About</a>
+      </nav>
+    </div>
+    <p class="container footer-copy">&copy; 2026 Jemlabs. Notes from the AI industrial revolution.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

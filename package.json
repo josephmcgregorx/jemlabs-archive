@@ -1,0 +1,11 @@
+{
+  "name": "jemlabs-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jemlabs founder archive and AI-native systems lab.",
+  "scripts": {
+    "build": "echo \"Static site ready\"",
+    "dev": "python3 -m http.server 4173",
+    "check": "python3 -m http.server 4173"
+  }
+}
